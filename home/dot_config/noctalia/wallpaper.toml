@@ -1,6 +1,5 @@
 [wallpaper]
 directory = "~/Pictures/wallpapers"
-enable = true
 per_monitor_directories = true
 
 [wallpaper.automation]
