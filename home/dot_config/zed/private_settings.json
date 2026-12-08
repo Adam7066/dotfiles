@@ -1,6 +1,7 @@
 {
   "default_open_behavior": "new_window",
   "cli_default_open_behavior": "new_window",
+  "restore_on_startup": "empty_tab",
   "agent": {
     "dock": "right",
     "favorite_models": [],
