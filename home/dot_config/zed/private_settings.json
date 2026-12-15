@@ -5,7 +5,7 @@
   "agent": {
     "dock": "right",
     "favorite_models": [],
-    "model_parameters": [],
+    "model_parameters": []
   },
   "buffer_font_family": "Hack Nerd Font Mono",
   "buffer_font_size": 16.0,
@@ -13,28 +13,31 @@
   "ui_font_size": 16.0,
   "terminal": {
     "font_family": "Hack Nerd Font Mono",
-    "font_size": 16.0,
+    "font_size": 16.0
   },
   "project_panel": {
-    "dock": "left",
+    "dock": "left"
   },
   "theme": {
     "mode": "system",
     "light": "Catppuccin Latte",
-    "dark": "Catppuccin Mocha",
+    "dark": "Catppuccin Mocha"
   },
   "icon_theme": {
     "mode": "system",
     "light": "Catppuccin Latte",
-    "dark": "Catppuccin Mocha",
+    "dark": "Catppuccin Mocha"
+  },
+  "markdown_preview": {
+    "limit_content_width": false
   },
   "agent_servers": {
     "claude-acp": {
       "default_config_options": {
-        "model": "sonnet",
+        "model": "sonnet"
       },
-      "type": "registry",
-    },
+      "type": "registry"
+    }
   },
   "auto_install_extensions": {
     "html": true,
@@ -48,7 +51,13 @@
   "code_lens": "on",
   "languages": {
     "PHP": {
-      "language_servers": ["phpactor", "!intelephense", "!phptools", "!phpantom", "..."]
+      "language_servers": [
+        "phpactor",
+        "!intelephense",
+        "!phptools",
+        "!phpantom",
+        "..."
+      ]
     },
     "Go": {
       "inlay_hints": {
