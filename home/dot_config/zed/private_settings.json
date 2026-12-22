@@ -16,7 +16,8 @@
     "font_size": 16.0
   },
   "project_panel": {
-    "dock": "left"
+    "dock": "left",
+    "auto_fold_dirs": false
   },
   "theme": {
     "mode": "system",
