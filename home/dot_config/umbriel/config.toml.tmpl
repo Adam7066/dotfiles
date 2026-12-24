@@ -21,6 +21,7 @@ show_cheatsheet = false
 mode = "3840x2160@240.016"
 position = [0, 0]
 scale = 2
+focus_at_startup = true
 
 [output.HDMI-A-1]
 mode = "1920x1080@75.001"
@@ -28,9 +29,15 @@ position = [1920, 0]
 scale = 1.25
 {{- else if eq .hostname "office" -}}
 [output.DP-1]
-mode = "1920x1080@60"
+mode = "1920x1080@74.973"
 position = [0, 0]
 scale = 1
+
+[output.DP-2]
+mode = "1920x1080@100.000"
+position = [1920, 0]
+scale = 1
+focus_at_startup = true
 {{- end }}
 
 # ==============================================================================

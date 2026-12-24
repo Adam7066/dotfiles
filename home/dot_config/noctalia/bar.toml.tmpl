@@ -13,6 +13,17 @@ widget_spacing = 5
 center = ["workspaces"]
 end = ["tray", "group:g1", "clock"]
 
+{{ if eq .hostname "office" -}}
+[bar.default.monitor.dp2]
+match = "DP-2"
+enabled = true
+start = ["control-center", "screenshot", "cpu", "ram", "media"]
+
+[bar.default.monitor.dp1]
+match = "DP-1"
+enabled = true
+start = ["control-center", "media"]
+{{- else if eq .hostname "ap201tg" -}}
 [bar.default.monitor.dp1]
 match = "DP-1"
 enabled = true
@@ -22,6 +33,7 @@ start = ["control-center", "screenshot", "cpu", "ram", "media"]
 match = "HDMI-A-1"
 enabled = true
 start = ["control-center", "media"]
+{{- end }}
 
 [[bar.default.capsule_group]]
 enabled = true
